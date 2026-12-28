@@ -2,13 +2,18 @@
 
 Análise de registros de chamadas de um serviço de telefonia virtual para ajudar supervisores a identificar operadores que precisam de acompanhamento. Projeto do bootcamp de Análise de Dados da TripleTen.
 
-**Dashboard:** [abrir no Tableau Public](https://public.tableau.com/views/DashboardCallMeMaybe_17965911984630/Dashboard) · **Apresentação:** [PDF](https://drive.google.com/file/d/1TuaCBPwKgoJIxhYIjp2PlZ-ZYHYtiQTn/view?usp=sharing)
+**Dashboard:** [abrir no Tableau Public](https://public.tableau.com/views/DashboardCallMeMaybe_17965911984630/Dashboard) · **Apresentação:** [PDF](apresentacao/apresentacao_callmemaybe.pdf)
 
 ## Principais resultados
 - **291** dos **707** operadores avaliados (**41%**) atendem pelo menos um critério de ineficiência.
 - **76** operadores atendem dois ou três critérios e são a prioridade.
 - **53%** das chamadas recebidas foram perdidas, e **99%** das perdidas não têm operador registrado.
 - A taxa de perdidas é de **59,7%** nos fins de semana, contra **51,9%** nos dias úteis.
+
+## Arquivos
+- `callmemaybe_operadores_ineficientes.ipynb`: análise completa.
+- `decomposicao_do_problema.ipynb`: planejamento da análise.
+- `apresentacao/`: apresentação em PDF.
 
 ## Dados
 | Arquivo | Conteúdo |
@@ -51,6 +56,9 @@ Um operador pode atender mais de um critério.
 - A taxa de perdidas por operador não alcança as chamadas sem operador registrado.
 - Os dados cobrem cerca de 4 meses.
 
+## Próximos passos
+Testar outros limites de ineficiência e acompanhar os operadores priorizados em um novo período.
+
 ## Tecnologias
 Python · pandas · NumPy · Matplotlib · SciPy · Tableau Public · Jupyter Notebook
 
@@ -59,6 +67,8 @@ Python · pandas · NumPy · Matplotlib · SciPy · Tableau Public · Jupyter No
 pip install -r requirements.txt
 jupyter notebook callmemaybe_operadores_ineficientes.ipynb
 ```
+
+Execute os comandos na pasta raiz do repositório, onde também devem ficar os dois arquivos `telecom_*.csv`.
 
 ## Autor
 **Alexandre de Carvalho Silva** · [GitHub](https://github.com/AleCS2002)

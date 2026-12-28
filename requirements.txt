@@ -1,0 +1,5 @@
+jupyter
+matplotlib
+numpy
+pandas>=2.1,<3
+scipy
